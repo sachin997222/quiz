@@ -1,0 +1,171 @@
+.score-container{
+    width: 90%;
+    max-width: 400px;
+    /* background: white; */
+ 
+    margin:100px auto 0;
+    /* border-radius: 10px; */
+    /* padding: 25px; */
+
+   background: linear-gradient(145deg, #a18cd1, #fbc2eb);
+   border-radius: 1rem;
+   padding: 1.5rem;
+   color: 000;
+
+
+
+
+    display: none;
+
+}
+h1{
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+   
+   
+}
+h2{
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+    padding-top: 2rem;
+    color: rgb(3, 3, 3);
+
+}
+.score-bar{
+    margin-top: 2rem;
+    width: 100%;
+    height: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgb(233, 220, 220);
+
+}
+.show-score{
+    width: 100%;
+    height: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #f44336;
+}
+.btn{
+    display: flex;
+    justify-self: center;
+    margin-top: 3rem;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    padding: 0.8rem 1.8rem;
+    background: #f44336;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 2rem;
+    margin-bottom: 4rem;
+     transition: all 0.4s ease-in;
+
+}
+.btn:hover{
+    background: transparent;
+    border: 1px solid #f44336;
+    color:black;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px #ccc,-5px 5px 10px #ccc,5px -5px 10px #ccc,-5px -5px 10px #ccc;
+    margin-bottom: 62px;
+    
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+/* Score Card */
+.score-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Heading */
+.score-container h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.score-container h2 {
+  font-size: 28px;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Score Bar */
+.score-bar {
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.4);
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.show-score {
+  height: 100%;
+  width: 0%; /* JS se update hoga */
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  transition: width 0.6s ease;
+}
+
+/* Restart Button */
+.btn {
+  padding: 12px 35px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #dd2476, #ff512f);
+  transform: scale(1.05);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
